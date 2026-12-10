@@ -22,7 +22,7 @@ async function main() {
 
   // Desplegar contrato
   console.log("Desplegando token Altarians42...");
-  const Altarians42 = await ethers.getContractFactory("Altarians42", deployerAddress);
+  const Altarians42 = await ethers.getContractFactory("Altarians42", owner);
   const altarians42 = await Altarians42.deploy();
   await altarians42.waitForDeployment();
 
@@ -53,7 +53,7 @@ async function main() {
   const symbol = await altarians42.getsymbol();
   const decimals = await altarians42.getdecimals();
   const totalSupply = await altarians42.gettotalSupply();
-  const owner = await altarians42.owner();
+  const owner2 = await altarians42.owner();
   const ownerBalance = await altarians42.getbalanceOf(owner);
 
   console.log("\nINFORMACION DEL TOKEN:");
@@ -62,7 +62,7 @@ async function main() {
   console.log(`   Decimales: ${decimals}`);
   console.log(`   Suministro Total: ${totalSupply.toString()} (unidades minimas)`);
   console.log(`   Suministro Total: ${ethers.formatUnits(totalSupply, decimals)} ${symbol}`);
-  console.log(`   Propietario: ${owner}`);
+  console.log(`   Propietario: ${owner2}`);
   console.log(`   Saldo del Propietario: ${ethers.formatUnits(ownerBalance, decimals)} ${symbol}`);
 
   console.log("TOKEN LISTO PARA USAR");
@@ -82,7 +82,7 @@ async function main() {
       symbol: symbol,
       decimals: decimals,
       totalSupply: totalSupply.toString(),
-      owner: owner,
+      owner: owner2,
       ownerBalance: ownerBalance.toString(),
     },
   };
