@@ -1,0 +1,26 @@
+deployment/node_modules
+
+# Node modules
+/node_modules
+
+# Compilation output
+deployment/dist
+
+# pnpm deploy output
+deployment/bundle
+
+# Hardhat Build Artifacts
+deployment/hardhat/artifacts
+
+# Hardhat compilation (v2) support directory
+deployment/hardhat/cache
+
+# Typechain output
+deployment/types
+
+# Hardhat coverage reports
+deployment/coverage
+
+deployment/.env
+
+.env

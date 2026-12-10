@@ -1,0 +1,27 @@
+{
+  "name": "deployment",
+  "version": "1.0.0",
+  "description": "Despliegue Altarians42",
+  "type": "module",
+  "scripts": {
+    "compilar": "hardhat --config hardhat/hardhat.config.cjs compile",
+    "test:local": "hardhat --config hardhat/hardhat.config.cjs test hardhat/test/Altarians42.test.ts --network hardhat",
+    "node": "hardhat --config hardhat/hardhat.config.cjs node",
+    "deploy:local": "hardhat --config hardhat/hardhat.config.cjs run hardhat/scripts/deploy.ts",
+    "deploy:sepolia": "hardhat --config hardhat/hardhat.config.cjs run hardhat/scripts/deploy.ts --network sepolia",
+    "test-tx:local": "hardhat --config hardhat/hardhat.config.cjs run hardhat/scripts/test-transactions.ts --network hardhat",
+    "test-tx:sepolia": "hardhat --config hardhat/hardhat.config.cjs run hardhat/scripts/test-transactions.ts --network sepolia",
+    "check": "hardhat --config hardhat/hardhat.config.cjs --network sepolia verify"
+  },
+  "dependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^3.0.0",
+    "hardhat": "^2.20.0",
+    "ethers": "^6.9.0",
+    "dotenv": "^16.3.1",
+    "readline-sync": "^1.4.10"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
