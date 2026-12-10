@@ -259,6 +259,7 @@ TX 4: TRANSFERFROM
    Cantidad: 300.0 42ALT
 
 Las TX se han realizado
+0x0A80E5a58B1D12ca313a159a878832b198d7242d
 ```
 
 ---
