@@ -54,7 +54,7 @@ async function main() {
   const decimals = await altarians42.getdecimals();
   const totalSupply = await altarians42.gettotalSupply();
   const owner2 = await altarians42.owner();
-  const ownerBalance = await altarians42.getbalanceOf(owner);
+  const ownerBalance = await altarians42.getbalanceOf(owner2);
 
   console.log("\nINFORMACION DEL TOKEN:");
   console.log(`   Nombre: ${name}`);
